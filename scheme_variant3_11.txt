@@ -1,0 +1,19 @@
+# Формат строк:
+# scheme=11
+# variant=3
+# tank,id=1,p=200000,t=300,v=0.004,gas=air
+# link,name=d21,from=2,to=1,d=0.0005,mu=0.75,open=true
+
+scheme=11
+variant=3
+
+tank,id=1,p=200000,t=300,v=0.004,gas=air
+tank,id=2,p=500000,t=300,v=0.005,gas=helium
+tank,id=3,p=800000,t=300,v=0.003,gas=air
+tank,id=4,p=1200000,t=300,v=0.0,gas=air
+
+link,name=d21,from=2,to=1,d=0.0005,mu=0.75,open=true
+link,name=d13,from=1,to=3,d=0.0008,mu=0.75,open=true
+link,name=d34,from=3,to=4,d=0.0009,mu=0.8,open=false
+link,name=d113,from=1,to=3,d=0.0005,mu=0.65,open=false
+

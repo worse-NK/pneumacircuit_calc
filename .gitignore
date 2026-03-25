@@ -19,3 +19,14 @@ target
 #  and can be added to the global gitignore or merged into this file.  For a more nuclear
 #  option (not recommended) you can uncomment the following to ignore the entire idea folder.
 #.idea/
+
+# Generated outputs from local runs
+pressures.csv
+temperatures.csv
+flows.csv
+pressures.png
+temperatures.png
+flows.png
+flows_by_link.png
+helium_concentration.png
+air_concentration.png
